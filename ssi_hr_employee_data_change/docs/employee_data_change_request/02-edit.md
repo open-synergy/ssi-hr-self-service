@@ -4,7 +4,7 @@
 >
 > **Model:** `employee_data_change_request`
 >
-> **Menu:** Human Resource > Employees > Employee Data Change Request
+> **Menu:** Human Resource > Employee Data Change Request
 >
 > **Actor:** user in group _Employee Data Change Request — User_
 >
@@ -17,7 +17,7 @@
 
 ## Flow
 
-1. Open the **Human Resource > Employees > Employee Data Change Request** menu.
+1. Open the **Human Resource > Employee Data Change Request** menu.
 2. Find and open the record to edit.
 3. Change **Employee** (and, while in **Draft**, **Date**) as needed. The **Previous**
    values are taken again from the new employee when the record is saved.

@@ -190,7 +190,7 @@
 
     <menuitem
         id="employee_data_change_request_menu"
-        parent="ssi_hr.hr_employee_menu"
+        parent="ssi_hr.menu_root_human_resource"
         action="employee_data_change_request_action"
         groups="employee_data_change_request_viewer_group"
         sequence="20"

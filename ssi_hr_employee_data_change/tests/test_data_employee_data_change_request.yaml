@@ -346,3 +346,47 @@ scenarios:
           state:
             type: "value"
             expected: "draft"
+
+  - name: "Employee Data Change Request - Menu sits under the Human Resource root"
+    steps:
+      - step: "Get the request menu"
+        action: "ref"
+        xml_id: "ssi_hr_employee_data_change.employee_data_change_request_menu"
+        save_as: "request_menu"
+
+      - step: "Get the viewer group"
+        action: "ref"
+        xml_id: "ssi_hr_employee_data_change.employee_data_change_request_viewer_group"
+        save_as: "viewer_group"
+
+      - step: "Get the Human Resource root menu"
+        action: "ref"
+        xml_id: "ssi_hr.menu_root_human_resource"
+        save_as: "hr_root_menu"
+
+      - step: "Request menu is a direct child of the root and keeps its group"
+        action: "assert"
+        target: "request_menu"
+        asserts:
+          parent_id:
+            type: "m2o"
+            expected: "REC: hr_root_menu"
+          groups_id:
+            type: "m2m"
+            check: "contains"
+            expected_records:
+              - "REC: viewer_group"
+
+      - step: "Get the Employees menu"
+        action: "ref"
+        xml_id: "ssi_hr.hr_employee_menu"
+        save_as: "employees_menu"
+
+      - step: "Employees menu has no child created by this module"
+        action: "search"
+        model: "ir.ui.menu"
+        domain:
+          - ["id", "=", "EVAL: registry['request_menu'].id"]
+          - ["parent_id", "=", "EVAL: registry['employees_menu'].id"]
+        save_as: "stray_children"
+        expect_count: 0

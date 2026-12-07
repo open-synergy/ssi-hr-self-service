@@ -6,20 +6,16 @@ odoo.define("ssi_hr_employee_data_change.employee_data_change_request_tour", fun
     var tour = require("web_tour.tour");
 
     // Flow 1 of every IK in this file: "Open the Human Resource >
-    // Employees > Employee Data Change Request menu." "Employees" has a
-    // child menu, so it renders as a dropdown-toggle section; the request
-    // menu is the leaf underneath it. The breadcrumb gate checks the ACTION
-    // title ("Employee Data Change Request").
+    // Employee Data Change Request menu." The request menu is a direct
+    // child of the Human Resource app root, so it is a leaf section item.
+    // The breadcrumb gate checks the ACTION title ("Employee Data Change
+    // Request").
     var openList = function () {
         return [
             tour.stepUtils.showAppsMenuItem(),
             {
                 content: "Open the Human Resource app",
                 trigger: '.o_app[data-menu-xmlid="ssi_hr.menu_root_human_resource"]',
-            },
-            {
-                content: "Open the Employees menu",
-                trigger: '.o_menu_sections [data-menu-xmlid="ssi_hr.hr_employee_menu"]',
             },
             {
                 content: "Open the Employee Data Change Request menu",

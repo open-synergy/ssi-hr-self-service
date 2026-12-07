@@ -4,7 +4,7 @@
 >
 > **Model:** `employee_data_change_request`
 >
-> **Menu:** Human Resource > Employees > Employee Data Change Request
+> **Menu:** Human Resource > Employee Data Change Request
 >
 > **Actor:** user in group _Employee Data Change Request — Validator_
 >
@@ -26,7 +26,7 @@
 
 ## Flow
 
-1. Open the **Human Resource > Employees > Employee Data Change Request** menu.
+1. Open the **Human Resource > Employee Data Change Request** menu.
 2. Open the record whose approval process is stalled.
 3. Click the **Restart Approval Process** button.
 4. Click **OK** on the confirmation dialog.

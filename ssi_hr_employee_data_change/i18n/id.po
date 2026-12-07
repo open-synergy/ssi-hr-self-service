@@ -1,0 +1,1064 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ssi_hr_employee_data_change
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 14.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Language: id\n"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__name
+msgid "# Document"
+msgstr "No. Dokumen"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__request_id
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__request_id
+msgid "# Request"
+msgstr "No. Permintaan"
+
+#. module: ssi_hr_employee_data_change
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_form
+msgid "Academic History"
+msgstr "Riwayat Pendidikan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__academic_ids
+msgid "Academic history entries to add once the request is done."
+msgstr "Entri riwayat pendidikan yang ditambahkan setelah permintaan selesai."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_needaction
+msgid "Action Needed"
+msgstr "Perlu Tindakan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__active_approval_ids
+msgid "Active Approvals"
+msgstr "Persetujuan Aktif"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__active_approver_partner_ids
+msgid "Active Partners"
+msgstr "Mitra Aktif"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__active_approver_user_ids
+msgid "Active Users"
+msgstr "Pengguna Aktif"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_ids
+msgid "Activities"
+msgstr "Aktivitas"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Dekorasi Pengecualian Aktivitas"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_state
+msgid "Activity State"
+msgstr "Status Aktivitas"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Ikon Jenis Aktivitas"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_all_group
+msgid "All"
+msgstr "Semua"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_direct_all_subordinate_group
+msgid "All Subordinate"
+msgstr "Semua Bawahan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__allowed_policy_template_ids
+msgid "Allowed Policy Templates"
+msgstr "Templat Kebijakan yang Diizinkan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__approval_template_id
+msgid "Approval Configuration"
+msgstr "Konfigurasi Persetujuan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__approval_template_id
+msgid "Approval Template"
+msgstr "Templat Persetujuan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__approval_ids
+msgid "Approvals"
+msgstr "Persetujuan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__approve_ok
+msgid ""
+"Approve policy\n"
+"\n"
+"* If active user can see and execute 'Approve' button"
+msgstr ""
+"Kebijakan persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Setujui'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__approved
+msgid "Approved"
+msgstr "Disetujui"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_attachment_count
+msgid "Attachment Count"
+msgstr "Jumlah Lampiran"
+
+#. module: ssi_hr_employee_data_change
+#: code:addons/ssi_hr_employee_data_change/models/employee_data_change_request.py:0
+#, python-format
+msgid "BPJS Employment"
+msgstr "BPJS Ketenagakerjaan"
+
+#. module: ssi_hr_employee_data_change
+#: code:addons/ssi_hr_employee_data_change/models/employee_data_change_request.py:0
+#, python-format
+msgid "BPJS Health"
+msgstr "BPJS Kesehatan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_child__birthdate_date
+msgid "Birth date of the child."
+msgstr "Tanggal lahir anak."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__birthdate_date
+msgid "Birthdate"
+msgstr "Tanggal Lahir"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__approve_ok
+msgid "Can Approve"
+msgstr "Dapat Menyetujui"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__cancel_ok
+msgid "Can Cancel"
+msgstr "Dapat Membatalkan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__confirm_ok
+msgid "Can Confirm"
+msgstr "Dapat Mengonfirmasi"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__done_ok
+msgid "Can Finished"
+msgstr "Dapat Diselesaikan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__manual_number_ok
+msgid "Can Input Manual Document Number"
+msgstr "Dapat Mengisi Nomor Dokumen Secara Manual"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__reject_ok
+msgid "Can Reject"
+msgstr "Dapat Menolak"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__restart_ok
+msgid "Can Restart"
+msgstr "Dapat Memulai Ulang"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__restart_approval_ok
+msgid "Can Restart Approval"
+msgstr "Dapat Memulai Ulang Persetujuan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__cancel_reason_id
+msgid "Cancel Reason"
+msgstr "Alasan Pembatalan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__cancel_ok
+msgid ""
+"Cancel policy\n"
+"\n"
+"* If active user can see and execute 'Cancel' button"
+msgstr ""
+"Kebijakan pembatalan\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan menekan tombol 'Batal'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_certificate
+msgid "Certificate level of the employee before the change."
+msgstr "Jenjang ijazah karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_form
+msgid "Children"
+msgstr "Anak"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__child_ids
+msgid "Children to add to the employee once the request is done."
+msgstr "Anak yang ditambahkan ke karyawan setelah permintaan selesai."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__company_id
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_company_group
+msgid "Company"
+msgstr "Perusahaan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__company_partner_id
+msgid "Company Partner"
+msgstr "Mitra Perusahaan"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_company_child_group
+msgid "Company and All Child Companies"
+msgstr "Perusahaan dan Semua Perusahaan Turunan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__company_id
+msgid ""
+"Company that own the document\n"
+"\n"
+"* Automatically filled with user's company.\n"
+"  Default company can be changed"
+msgstr ""
+"Perusahaan yang memiliki dokumen\n"
+"\n"
+"* Diisi otomatis dengan perusahaan pengguna.\n"
+"  Perusahaan default dapat diubah"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__confirm_ok
+msgid ""
+"Confirm policy\n"
+"\n"
+"* If active user can see and execute 'Confirm' button"
+msgstr ""
+"Kebijakan konfirmasi\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Konfirmasi'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__create_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__create_uid
+msgid "Created by"
+msgstr "Dibuat oleh"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__create_date
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__create_date
+msgid "Created on"
+msgstr "Dibuat pada"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__request_id
+msgid "Data change request that adds this academic history."
+msgstr "Permintaan perubahan data yang menambahkan riwayat pendidikan ini."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_child__request_id
+msgid "Data change request that adds this child."
+msgstr "Permintaan perubahan data yang menambahkan anak ini."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__date
+msgid "Date"
+msgstr "Tanggal"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__date_end
+msgid "Date End"
+msgstr "Tanggal Selesai"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__date_start
+msgid "Date Start"
+msgstr "Tanggal Mulai"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_birthday
+msgid "Date of birth of the employee before the change."
+msgstr "Tanggal lahir karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__date
+msgid "Date of the data change request. Defaults to today."
+msgstr "Tanggal permintaan perubahan data. Default hari ini."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__date_end
+msgid "Date the study ended."
+msgstr "Tanggal studi berakhir."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__date_start
+msgid "Date the study started."
+msgstr "Tanggal studi dimulai."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__department_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_search
+msgid "Department"
+msgstr "Departemen"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__diploma
+msgid "Diploma Number"
+msgstr "Nomor Ijazah"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_direct_subordinate_group
+msgid "Direct Subordinate"
+msgstr "Bawahan Langsung"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__display_name
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__display_name
+msgid "Display Name"
+msgstr "Nama Tampilan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__done_ok
+msgid ""
+"Done policy\n"
+"\n"
+"* If active user can see and execute 'Done' button"
+msgstr ""
+"Kebijakan Selesai\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan mengeksekusi tombol 'Selesai'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__education_level_id
+msgid "Education Level"
+msgstr "Jenjang Pendidikan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__employee_id
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_search
+msgid "Employee"
+msgstr "Karyawan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.actions.act_window,name:ssi_hr_employee_data_change.employee_data_change_request_action
+#: model:ir.model,name:ssi_hr_employee_data_change.model_employee_data_change_request
+#: model:ir.module.category,name:ssi_hr_employee_data_change.employee_data_change_request_data_ownership_module_category
+#: model:ir.module.category,name:ssi_hr_employee_data_change.employee_data_change_request_workflow_module_category
+#: model:ir.ui.menu,name:ssi_hr_employee_data_change.employee_data_change_request_menu
+msgid "Employee Data Change Request"
+msgstr "Permintaan Perubahan Data Karyawan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model,name:ssi_hr_employee_data_change.model_employee_data_change_request_academic
+msgid "Employee Data Change Request - Academic"
+msgstr "Permintaan Perubahan Data Karyawan - Pendidikan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model,name:ssi_hr_employee_data_change.model_employee_data_change_request_child
+msgid "Employee Data Change Request - Child"
+msgstr "Permintaan Perubahan Data Karyawan - Anak"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__employee_partner_id
+msgid "Employee Partner"
+msgstr "Mitra Karyawan"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.group_employee_self_service_api
+msgid "Employee Self-Service API"
+msgstr "API Layanan Mandiri Karyawan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__employee_partner_id
+msgid ""
+"Enter here the private address of the employee, not the one linked to your company."
+msgstr ""
+"Masukkan di sini alamat pribadi karyawan, bukan alamat yang terkait dengan perusahaan Anda."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__field_of_study_id
+msgid "Field of Study"
+msgstr "Bidang Studi"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__field_of_study_id
+msgid "Field of study."
+msgstr "Bidang studi."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_follower_ids
+msgid "Followers"
+msgstr "Pengikut"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_channel_ids
+msgid "Followers (Channels)"
+msgstr "Pengikut (Saluran)"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Pengikut (Mitra)"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Ikon Font Awesome mis. fa-tasks"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or information related to the transaction."
+msgstr ""
+"Catatan bebas yang dilampirkan pada dokumen, digunakan untuk keterangan atau informasi tambahan terkait transaksi."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_child__name
+msgid "Full name of the child."
+msgstr "Nama lengkap anak."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__gender
+msgid "Gender"
+msgstr "Jenis Kelamin"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_child__gender
+msgid "Gender of the child."
+msgstr "Jenis kelamin anak."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_gender
+msgid "Gender of the employee before the change."
+msgstr "Jenis kelamin karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__id
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__id
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__id
+msgid "ID"
+msgstr "ID"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_exception_icon
+msgid "Icon"
+msgstr "Ikon"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Ikon untuk menunjukkan aktivitas pengecualian."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_identification_id
+msgid "Identification number of the employee before the change."
+msgstr "Nomor identitas karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__message_needaction
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__message_unread
+msgid "If checked, new messages require your attention."
+msgstr "Jika dicentang, pesan baru memerlukan perhatian Anda."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Jika dicentang, beberapa pesan mengalami kesalahan pengiriman."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__name
+msgid "Institution"
+msgstr "Institusi"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_is_follower
+msgid "Is Follower"
+msgstr "Adalah Pengikut"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__job_id
+msgid "Job Position"
+msgstr "Jabatan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic____last_update
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child____last_update
+msgid "Last Modified on"
+msgstr "Terakhir Diubah pada"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__write_uid
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__write_uid
+msgid "Last Updated by"
+msgstr "Terakhir Diperbarui oleh"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__write_date
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__write_date
+msgid "Last Updated on"
+msgstr "Terakhir Diperbarui pada"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_academic__gpa
+msgid "Latest GPA"
+msgstr "IPK Terakhir"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__gpa
+msgid "Latest grade point average."
+msgstr "Indeks prestasi kumulatif terakhir."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__education_level_id
+msgid "Level of the education."
+msgstr "Jenjang pendidikan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_main_attachment_id
+msgid "Main Attachment"
+msgstr "Lampiran Utama"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__manager_id
+msgid "Manager"
+msgstr "Atasan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__manual_number_ok
+msgid ""
+"Manual number assignment policy\n"
+"\n"
+"* If active user can edit document number"
+msgstr ""
+"Kebijakan penetapan nomor manual\n"
+"\n"
+"* Jika aktif, pengguna dapat mengedit nomor dokumen"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_marital
+msgid "Marital status of the employee before the change."
+msgstr "Status pernikahan karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_has_error
+msgid "Message Delivery error"
+msgstr "Kesalahan Pengiriman Pesan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_ids
+msgid "Messages"
+msgstr "Pesan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Batas Waktu Aktivitas Saya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request_child__name
+msgid "Name"
+msgstr "Nama"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__name
+msgid "Name of the school or university."
+msgstr "Nama sekolah atau universitas."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__need_validation
+msgid "Need Validation"
+msgstr "Perlu Validasi"
+
+#. module: ssi_hr_employee_data_change
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_form
+msgid "New"
+msgstr "Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__academic_ids
+msgid "New Academic History"
+msgstr "Riwayat Pendidikan Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_certificate
+msgid "New Certificate Level"
+msgstr "Jenjang Ijazah Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__child_ids
+msgid "New Children"
+msgstr "Anak Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_birthday
+msgid "New Date of Birth"
+msgstr "Tanggal Lahir Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_gender
+msgid "New Gender"
+msgstr "Jenis Kelamin Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_identification_id
+msgid "New Identification No"
+msgstr "Nomor Identitas Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_marital
+msgid "New Marital Status"
+msgstr "Status Pernikahan Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_image_1920
+msgid "New Photo"
+msgstr "Foto Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_place_of_birth
+msgid "New Place of Birth"
+msgstr "Tempat Lahir Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_religion_id
+msgid "New Religion"
+msgstr "Agama Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_spouse_birthdate
+msgid "New Spouse Birthdate"
+msgstr "Tanggal Lahir Pasangan Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__new_spouse_complete_name
+msgid "New Spouse Complete Name"
+msgstr "Nama Lengkap Pasangan Baru"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_certificate
+msgid "New certificate level. Leave empty to keep the current one."
+msgstr "Jenjang ijazah baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_birthday
+msgid "New date of birth. Leave empty to keep the current one."
+msgstr "Tanggal lahir baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_gender
+msgid "New gender. Leave empty to keep the current one."
+msgstr "Jenis kelamin baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_identification_id
+msgid "New identification number. Leave empty to keep the current one."
+msgstr "Nomor identitas baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_marital
+msgid "New marital status. Leave empty to keep the current one."
+msgstr "Status pernikahan baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_image_1920
+msgid "New photo. Leave empty to keep the current one."
+msgstr "Foto baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_place_of_birth
+msgid "New place of birth. Leave empty to keep the current one."
+msgstr "Tempat lahir baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_religion_id
+msgid "New religion. Leave empty to keep the current one."
+msgstr "Agama baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_spouse_birthdate
+msgid "New spouse birthdate. Leave empty to keep the current one."
+msgstr ""
+"Tanggal lahir pasangan baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__new_spouse_complete_name
+msgid "New spouse name. Leave empty to keep the current one."
+msgstr "Nama pasangan baru. Kosongkan untuk mempertahankan yang sekarang."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Batas Waktu Aktivitas Berikutnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_summary
+msgid "Next Activity Summary"
+msgstr "Ringkasan Aktivitas Berikutnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_type_id
+msgid "Next Activity Type"
+msgstr "Jenis Aktivitas Berikutnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__next_approval_ids
+msgid "Next Approvals"
+msgstr "Persetujuan Berikutnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__note
+msgid "Note"
+msgstr "Catatan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Jumlah Tindakan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_has_error_counter
+msgid "Number of errors"
+msgstr "Jumlah Kesalahan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__message_needaction_counter
+msgid "Number of messages which requires an action"
+msgstr "Jumlah pesan yang memerlukan tindakan"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Jumlah pesan dengan kesalahan pengiriman"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request_academic__diploma
+msgid "Number of the diploma."
+msgstr "Nomor ijazah."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__message_unread_counter
+msgid "Number of unread messages"
+msgstr "Jumlah pesan yang belum dibaca"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
+msgstr ""
+"Mitra (res.partner) yang terkait dengan perusahaan dokumen\n"
+"\n"
+"* Otomatis mengikuti 'company_id.partner_id'.\n"
+"* Digunakan untuk pelaporan/pencetakan dokumen yang memerlukan mitra\n"
+"  tingkat perusahaan, bukan mitra pengguna penanggung jawab."
+
+#. module: ssi_hr_employee_data_change
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_form
+msgid "Personal Data"
+msgstr "Data Pribadi"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_image_1920
+msgid "Photo of the employee before the change."
+msgstr "Foto karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_place_of_birth
+msgid "Place of birth of the employee before the change."
+msgstr "Tempat lahir karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__policy_template_id
+msgid "Policy Template"
+msgstr "Templat Kebijakan"
+
+#. module: ssi_hr_employee_data_change
+#: model_terms:ir.ui.view,arch_db:ssi_hr_employee_data_change.employee_data_change_request_view_form
+msgid "Previous"
+msgstr "Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_certificate
+msgid "Previous Certificate Level"
+msgstr "Jenjang Ijazah Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_birthday
+msgid "Previous Date of Birth"
+msgstr "Tanggal Lahir Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_gender
+msgid "Previous Gender"
+msgstr "Jenis Kelamin Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_identification_id
+msgid "Previous Identification No"
+msgstr "Nomor Identitas Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_marital
+msgid "Previous Marital Status"
+msgstr "Status Pernikahan Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_image_1920
+msgid "Previous Photo"
+msgstr "Foto Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_place_of_birth
+msgid "Previous Place of Birth"
+msgstr "Tempat Lahir Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_religion_id
+msgid "Previous Religion"
+msgstr "Agama Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_spouse_birthdate
+msgid "Previous Spouse Birthdate"
+msgstr "Tanggal Lahir Pasangan Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__old_spouse_complete_name
+msgid "Previous Spouse Complete Name"
+msgstr "Nama Lengkap Pasangan Sebelumnya"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__reject_ok
+msgid ""
+"Reject policy\n"
+"\n"
+"* If active user can see and execute 'Reject' button"
+msgstr ""
+"Kebijakan penolakan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Tolak'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__rejected
+msgid "Rejected"
+msgstr "Ditolak"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_religion_id
+msgid "Religion of the employee before the change."
+msgstr "Agama karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__user_id
+msgid "Responsible"
+msgstr "Penanggung Jawab"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__activity_user_id
+msgid "Responsible User"
+msgstr "Pengguna Penanggung Jawab"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__restart_approval_ok
+msgid ""
+"Restart approval policy\n"
+"\n"
+"* If active user can see and execute 'Restart Approval' button"
+msgstr ""
+"Kebijakan mulai ulang persetujuan\n"
+"\n"
+"* Jika pengguna aktif dapat melihat dan mengeksekusi tombol 'Mulai Ulang Persetujuan'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__restart_ok
+msgid ""
+"Restart policy\n"
+"\n"
+"* If active user can see and execute 'Restart' button"
+msgstr ""
+"Kebijakan mulai ulang\n"
+"\n"
+"* Jika aktif, pengguna dapat melihat dan mengeksekusi tombol 'Mulai Ulang'"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__reviewer_id
+msgid "Reviewer"
+msgstr "Pemeriksa"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,comment:ssi_hr_employee_data_change.group_employee_self_service_api
+msgid ""
+"Service accounts of external employee self-service applications. Members may call the self-service methods of the Employee Data Change Request on behalf of an employee."
+msgstr ""
+"Akun layanan aplikasi layanan mandiri karyawan eksternal. Anggota dapat memanggil metode layanan mandiri Permintaan Perubahan Data Karyawan atas nama karyawan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_spouse_birthdate
+msgid "Spouse birthdate of the employee before the change."
+msgstr "Tanggal lahir pasangan karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__old_spouse_complete_name
+msgid "Spouse name of the employee before the change."
+msgstr "Nama pasangan karyawan sebelum perubahan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__state
+msgid "State"
+msgstr "Status"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Status berdasarkan aktivitas\n"
+"Terlambat: Tanggal jatuh tempo telah lewat\n"
+"Hari ini: Tanggal aktivitas adalah hari ini\n"
+"Direncanakan: Aktivitas di masa depan."
+
+#. module: ssi_hr_employee_data_change
+#: code:addons/ssi_hr_employee_data_change/models/employee_data_change_request.py:0
+#, python-format
+msgid "Tax ID (NPWP/NIK)"
+msgstr "ID Pajak (NPWP/NIK)"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__name
+msgid ""
+"Transaction/document number\n"
+"\n"
+"* Unique indentifer of transaction\n"
+"* Leave '/' to automatically generate number\n"
+"* Change '/' into any number/identifier to manually assign number.\n"
+"  Manual number assignment can be done in 'Draft' state\n"
+"  Only user with 'Can Manualy Assign Number' policy can manually assign number.\n"
+"* Transaction with number other than '/' can not be deleted."
+msgstr ""
+"Nomor transaksi/dokumen\n"
+"\n"
+"* Pengenal unik transaksi\n"
+"* Biarkan '/' untuk menghasilkan nomor secara otomatis\n"
+"* Ubah '/' menjadi nomor/pengenal apa pun untuk menetapkan nomor secara manual.\n"
+"  Penetapan nomor manual dapat dilakukan dalam status 'Draft'\n"
+"  Hanya pengguna dengan kebijakan 'Dapat Menetapkan Nomor Manual' yang dapat menetapkan nomor secara manual.\n"
+"* Transaksi dengan nomor selain '/' tidak dapat dihapus."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Jenis aktivitas pengecualian pada catatan."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_unread
+msgid "Unread Messages"
+msgstr "Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__message_unread_counter
+msgid "Unread Messages Counter"
+msgstr "Penghitung Pesan yang Belum Dibaca"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_user_group
+msgid "User"
+msgstr "Pengguna"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__user_id
+msgid ""
+"User that responsible for document\n"
+"\n"
+"* Create user can be different with responsible user\n"
+"* Automatically filled with user that initiate document creation.\n"
+"  Default responsible can be changed."
+msgstr ""
+"Pengguna yang bertanggung jawab atas dokumen\n"
+"\n"
+"* Pembuat dokumen bisa berbeda dengan pengguna yang bertanggung jawab\n"
+"* Diisi otomatis dengan pengguna yang memulai pembuatan dokumen.\n"
+"  Penanggung jawab default dapat diubah."
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__reviewer_id
+msgid ""
+"User that responsible to review document\n"
+"\n"
+"* Unless it configured to approve reviewer does not equal to approver"
+msgstr ""
+"Pengguna yang bertanggung jawab meninjau dokumen\n"
+"\n"
+"* Kecuali dikonfigurasi untuk menyetujui, pemeriksa tidak sama dengan penyetuju"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__active_approver_user_ids
+msgid "Users that can approve/reject document"
+msgstr "Pengguna yang dapat menyetujui/menolak dokumen"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_validator_group
+msgid "Validator"
+msgstr "Validator"
+
+#. module: ssi_hr_employee_data_change
+#: model:res.groups,name:ssi_hr_employee_data_change.employee_data_change_request_viewer_group
+msgid "Viewer"
+msgstr "Pelihat"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,field_description:ssi_hr_employee_data_change.field_employee_data_change_request__website_message_ids
+msgid "Website Messages"
+msgstr "Pesan Situs Web"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__website_message_ids
+msgid "Website communication history"
+msgstr "Riwayat komunikasi situs web"
+
+#. module: ssi_hr_employee_data_change
+#: model:ir.model.fields,help:ssi_hr_employee_data_change.field_employee_data_change_request__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
+msgstr ""
+"Status alur kerja dokumen\n"
+"\n"
+"* 'draft' adalah satu-satunya status dasar yang disediakan mixin ini.\n"
+"* Status lain (mis. confirmed, done, cancel) ditambahkan oleh modul mixin\n"
+"  turunan (seperti mixin confirm/done/cancel) melalui 'selection_add'."

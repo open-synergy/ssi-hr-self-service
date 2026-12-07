@@ -5,7 +5,7 @@
 
 {
     "name": "Employee Data Change Request",
-    "version": "14.0.1.2.1",
+    "version": "14.0.1.2.2",
     "website": "https://simetri-sinergi.id",
     "author": "OpenSynergy Indonesia, PT. Simetri Sinergi Indonesia",
     "contributors": [

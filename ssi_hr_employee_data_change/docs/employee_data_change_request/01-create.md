@@ -4,7 +4,7 @@
 >
 > **Model:** `employee_data_change_request`
 >
-> **Menu:** Human Resource > Employees > Employee Data Change Request
+> **Menu:** Human Resource > Employee Data Change Request
 >
 > **Actor:** user in group _Employee Data Change Request — User_
 >
@@ -28,7 +28,7 @@
 
 ## Flow
 
-1. Open the **Human Resource > Employees > Employee Data Change Request** menu.
+1. Open the **Human Resource > Employee Data Change Request** menu.
 2. Click the **New** button. **(14.0: "Create")**
 3. Fill in the required fields:
    - **Employee** _(required)_: Automatically filled from the current user's linked

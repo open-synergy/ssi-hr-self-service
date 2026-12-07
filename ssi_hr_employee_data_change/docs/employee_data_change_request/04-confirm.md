@@ -4,7 +4,7 @@
 >
 > **Model:** `employee_data_change_request`
 >
-> **Menu:** Human Resource > Employees > Employee Data Change Request
+> **Menu:** Human Resource > Employee Data Change Request
 >
 > **Actor:** user in group _Employee Data Change Request — User_
 >
@@ -29,7 +29,7 @@
 
 ## Flow
 
-1. Open the **Human Resource > Employees > Employee Data Change Request** menu.
+1. Open the **Human Resource > Employee Data Change Request** menu.
 2. Open the record to confirm.
 3. Click the **Confirm** button.
 4. Click **OK** on the confirmation dialog.
